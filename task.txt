@@ -1,0 +1,20 @@
+Intermediate Python Coding Tasks
+
+1. Write a Python program to remove duplicate elements from a list without using set().
+2. Create a program that counts the frequency of each character in a given string.
+3. Write a Python function to check if two strings are anagrams of each other.
+4. Write a Python program to find the second largest number in a list.
+5. Create a function that takes a list of numbers and returns only the even numbers using list comprehension.
+6. Write a Python class `Student` with attributes `name`, `age`, and `marks`, and a method to display the details.
+7. Create a Python program to read data from a text file and count how many lines, words, and characters it has.
+8. Write a program to merge two dictionaries into one without using the built-in `update()` method.
+9. Implement a program that reverses the words in a sentence (not the characters).
+10. Write a Python function to find all numbers between 1 and 1000 that are divisible by 7 but not by 5.
+11. Create a Python program that simulates a simple calculator using functions for +, -, *, and / operations.
+12. Write a function to check if a number is a strong number (sum of factorial of digits equals the number).
+13. Create a Python program to find the longest word in a given text file.
+14. Write a Python script that counts how many vowels and consonants are in a given string.
+15. Implement a Python program to generate a dictionary that contains numbers (1–10) as keys and their cubes as values.
+
+---
+End of Intermediate Task List.
